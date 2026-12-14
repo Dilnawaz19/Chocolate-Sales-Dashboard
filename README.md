@@ -6,7 +6,7 @@ An interactive Chocolate Sales Dashboard developed using Microsoft Power BI to a
 
 ## 📸 Dashboard Preview
 
-![Chocolate Dashboard](Screenshots/Chocolate_Dashboard.webp)
+![Chocolate Sales Dashboard](Screenshot/Choc%20dashboard.png)
 
 ## 📌 Key Features
 
